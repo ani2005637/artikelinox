@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0b171a;
+    color: #e2e7e8;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b171a;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer utilities {
+  .text-brushed {
+    background: linear-gradient(
+      110deg,
+      #ffffff 0%,
+      #d8e2e4 32%,
+      #94a4a8 56%,
+      #eff5f5 78%,
+      #9cb0b3 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-copper-gradient {
+    background: linear-gradient(120deg, #74cfd3 0%, #2fa1a6 52%, #1e7e83 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .border-steel {
+    border-color: rgba(195, 202, 203, 0.14);
+  }
+
+  .glass-panel {
+    background: linear-gradient(
+      160deg,
+      rgba(16, 32, 36, 0.84) 0%,
+      rgba(7, 17, 19, 0.9) 100%
+    );
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(47, 161, 166, 0.16);
+  }
+
+  .sheen-overlay {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.08) 45%,
+      rgba(47, 161, 166, 0.14) 55%,
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+}
+
+/* Custom scrollbar matching official teal */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071113;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1d373d;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2fa1a6;
+}
+
+:focus-visible {
+  outline: 2px solid #2fa1a6;
+  outline-offset: 2px;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: page-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .page-enter {
+    animation: none !important;
+  }
+}

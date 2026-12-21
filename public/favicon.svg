@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0B171A"/>
+  <rect x="3" y="3" width="58" height="58" rx="9" stroke="#1E7E83" stroke-width="2" stroke-opacity="0.65"/>
+  <!-- Deep Petrol Left Ribbon -->
+  <path d="M12 49L28 13L31 19L19 45L36 37L39 43L12 49Z" fill="#2B5B61"/>
+  <!-- Architectural Steel Grey Top-Right Ribbon -->
+  <path d="M31 13L52 49H45L28 21L21 37L17 34L31 13Z" fill="#9AA0A3"/>
+  <!-- Official Artikel Teal Lower-Right Ribbon -->
+  <path d="M31 28L41 49H34L27 36L19 41L16 36L31 28Z" fill="#2FA1A6"/>
+</svg>
